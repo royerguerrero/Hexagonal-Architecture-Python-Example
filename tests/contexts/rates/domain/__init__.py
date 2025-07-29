@@ -1,0 +1,1 @@
+# Rates domain tests package 

@@ -1,0 +1,1 @@
+# Rates application tests package 
