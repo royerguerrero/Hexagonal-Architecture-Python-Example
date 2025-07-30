@@ -16,3 +16,11 @@ class RateLister:
             raise ValueError("Start date cannot be after end date")
 
         return self.rate_repository.search([start_date, end_date])
+
+    def list_all(self) -> "list[Rate]":
+        """List all rates from the repository."""
+        return self.rate_repository.find_all()
+
+    def list_by_month(self, month: Month) -> "list[Rate]":
+        """List rates for a specific month."""
+        return self.rate_repository.find_by_month(month)
