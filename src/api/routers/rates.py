@@ -31,7 +31,7 @@ async def list_rates(
         RateResponse(
             id=rate.id.value,
             month=f'{rate.month.year}-{rate.month.month:02d}',
-            value=rate.value
+            amount=rate.amount
         )
         for rate in rates
     ]

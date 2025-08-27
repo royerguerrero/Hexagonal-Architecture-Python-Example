@@ -135,4 +135,5 @@ class TestSimulation:
             payments=self.payments
         )
 
+
         assert simulation.get_balance(day) == expected_balance

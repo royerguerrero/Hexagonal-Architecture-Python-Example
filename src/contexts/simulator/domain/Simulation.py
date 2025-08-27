@@ -1,11 +1,11 @@
 # Local
-# Built-in
-from dataclasses import dataclass
-from typing import Any, Dict, List
-
 from src.contexts.simulator.domain.Payment import Payment
 from src.contexts.simulator.domain.RatePeriod import RatePeriod
 from src.contexts.simulator.domain.SimulationId import SimulationId
+
+# Built-in
+from dataclasses import dataclass
+from typing import List, Dict, Any
 
 
 @dataclass
@@ -101,6 +101,7 @@ class Simulation:
             "accumulated_interest": round(current_balance - current_capital, 2),
             "payment_history": payment_history
         }
+
     def _tem_to_daily_rate(self, tem: float) -> float:
         """Convert monthly effective rate (TEM) to daily rate"""
         return (1 + tem) ** (1/30) - 1
@@ -128,4 +129,3 @@ class Simulation:
         # Sort by day
         events.sort(key=lambda x: x["day"])
         return events
-

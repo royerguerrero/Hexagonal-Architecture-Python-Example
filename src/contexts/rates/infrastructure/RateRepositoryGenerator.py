@@ -13,7 +13,7 @@ class RateRepositoryGenerator(RateRepository):
         rates = []
         start_month, end_month = range[0], range[1]
 
-        rates_amounts = [26.39, 24.50, 22.00]
+        rates_amounts = [1.82, 1.95, 1.64]
 
         year, month = start_month.year, start_month.month
         index = 0
